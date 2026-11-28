@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE CLEAN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#">LUMIÈRE <span>CLEAN</span></a>
+  <nav>
+    <a href="#products">商品</a>
+    <a href="#about">こだわり</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="カートを開く">
+    カート <span class="badge" id="cartCount">0</span>
+  </button>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">PROFESSIONAL CLEANING SELECTION</p>
+  <h1>プロが選ぶ、<br>上質な掃除道具を、あなたの暮らしに。</h1>
+  <p class="lead">家事代行の現場で実際に使われている洗剤・掃除機・クロスを、ご家庭向けに一式お届けします。</p>
+  <a class="btn" href="#products">商品を見る</a>
+</section>
+
+<section id="products" class="section">
+  <h2 class="section-title">COLLECTION</h2>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<section id="about" class="section about">
+  <h2 class="section-title">OUR PROMISE</h2>
+  <div class="features">
+    <div><h3>現場品質</h3><p>実際の家事代行で使用している道具のみを厳選。</p></div>
+    <div><h3>一式でそろう</h3><p>必要なものをまとめて購入でき、買い足しの手間がありません。</p></div>
+    <div><h3>安心のサポート</h3><p>使い方に迷ったら、担当スタッフにご相談ください。</p></div>
+  </div>
+</section>
+
+<footer class="footer">© 2026 LUMIÈRE CLEAN. Sample Site.</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="カート">
+  <div class="drawer-head">
+    <h3>ショッピングカート</h3>
+    <button id="closeCart" aria-label="閉じる">✕</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>合計（税込）</span><strong id="cartTotal">¥0</strong></div>
+    <button class="btn full" id="checkout">ご注文手続きへ</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
